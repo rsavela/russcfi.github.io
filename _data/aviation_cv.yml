@@ -1,0 +1,115 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.6/schema.json
+#
+# Aviation resume for Russell Savela, in RenderCV format.
+#
+cv:
+  name: Russell Savela
+  headline: Commercial Pilot and Flight Instructor
+  location: Saint Petersburg, FL
+  email: rsavela@pm.me
+  photo:
+  phone:
+  website: https://www.russcfi.com
+  social_networks:
+    - network: LinkedIn
+      username: rsavela
+    - network: GitHub
+      username: rsavela
+  custom_connections:
+  sections:
+    Overview:
+      - bullet: "Commercial Pilot and Certificated Flight Instructor in St. Petersburg, Florida, providing instruction in airplanes and gliders since 2012. Senior cloud and AI/ML solutions architect with 15+ years of enterprise technology experience."
+    FAA Certificates:
+      - bullet: "**ATP/CTP Course:** Completed January 17, 2025"
+      - bullet: "**ATP ATM Written Exam:** Expires January 30, 2030"
+      - bullet: "**Commercial Pilot:** Airplane Multi Engine Land, Airplane Single Engine Land & Sea, Instrument Airplane, Glider"
+      - bullet: "**Flight Instructor:** Airplane Single Engine, Instrument Airplane, Glider"
+      - bullet: "**Ground Instructor:** Advanced Ground Instructor"
+      - bullet: "**Medical Certificate First Class:** Issued July 15, 2026"
+    Flight Experience:
+      - label: Total Time
+        details: "1,505 hours (PIC: 1,422)"
+      - label: Night
+        details: "83 hours"
+      - label: Multi-Engine
+        details: "50 hours"
+      - label: ATP Cross-Country
+        details: "710 hours"
+      - label: TAA
+        details: "178 hours"
+      - label: Instrument
+        details: "122 hours (Actual: 39)"
+      - label: Dual Given
+        details: "635 hours"
+      - label: Complex
+        details: "184 hours"
+      - label: High Performance
+        details: "302 hours"
+      - label: Tailwheel
+        details: "148 hours"
+      - label: Aircraft Flown
+        details: "C-172 (175 hrs), C-182 (57 hrs), C-150/152 (65 hrs), C-206 (16 hrs), PA-25 (140 hrs), P28R (105 hrs), P28A (68 hrs), P32R (20 hrs), PA32 (42 hrs), A23-19 (612 hrs), L-13/L-23 Blanik/Super Blanik (57 hrs), Columbia 400 (16 hrs), PA-23 (34 hrs)"
+    Experience:
+      - company: Self-Employed
+        position: Certificated Flight Instructor
+        date:
+        start_date: "2012"
+        end_date: present
+        location: St. Petersburg, FL
+        summary: Providing instruction in airplanes and gliders.
+        highlights:
+      - company: TD SYNNEX
+        position: Field Solutions Architect
+        date:
+        start_date: "2026"
+        end_date: present
+        location: Clearwater, FL
+        summary: Partner and Vendor lead for IBM HashiCorp Automation Software.
+        highlights:
+      - company: Amazon
+        position: Senior Solutions Architect
+        date:
+        start_date: "2017"
+        end_date: "2024"
+        location: St. Petersburg, FL
+        summary: Technical lead for an account team covering a strategic customer, specializing in AI/ML.
+        highlights:
+      - company: Dell
+        position: Systems Integration Senior Consultant
+        date:
+        start_date: "2007"
+        end_date: "2017"
+        location: St. Petersburg, FL
+        summary: Provided consulting services to Dell customers across industries in North America.
+        highlights:
+    Military Service:
+      - bullet: "**United States Air Force Reserve** (1996–1998) — Honorably Discharged."
+    Education:
+      - institution: Western Governors University
+        area: Computer Science
+        degree: Master of Science
+        date: "2026"
+        start_date:
+        end_date:
+        location: Salt Lake City, UT
+        summary:
+        highlights:
+      - institution: Southern New Hampshire University
+        area: Computer Science
+        degree: Bachelor of Science
+        date: "2025"
+        start_date:
+        end_date:
+        location: Manchester, NH
+        summary:
+        highlights:
+          - "Summa Cum Laude"
+      - institution: Speakeasy Sprachschule
+        area: German Language
+        degree: A2-B2 Course
+        date:
+        start_date: "2025"
+        end_date: "2026"
+        location: Munich, Germany
+        summary:
+        highlights:
