@@ -87,7 +87,7 @@ cv:
     Education:
       - institution: Western Governors University
         area: Computer Science
-        degree: Master of Science
+        degree: MS
         date: "2026"
         start_date:
         end_date:
@@ -96,7 +96,7 @@ cv:
         highlights:
       - institution: Southern New Hampshire University
         area: Computer Science
-        degree: Bachelor of Science
+        degree: BS
         date: "2025"
         start_date:
         end_date:
