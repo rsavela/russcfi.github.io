@@ -5,7 +5,6 @@ description: Building an airplane
 img: assets/img/12.jpg
 importance: 1
 category: aviation
-related_publications: true
 ---
 
 I stared building a VANS RV-7 in 2023. Hopefully, it will someday be completed.
