@@ -1,6 +1,8 @@
 ---
 layout: page
 title: aviation_resume
+nav: true
+nav_order: 7
 permalink: /aviation_resume/
 subtitle: Aviation Resume.
 
